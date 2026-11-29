@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-29T10:54+00:00",
+ "checked_at": "2026-11-29T19:07+00:00",
  "sources_ok": 11,
  "sources_failed": 28,
  "active_jobs": 31,
@@ -232,7 +232,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "HttpError: HTTP 422 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "seconds": null
   },
   {
@@ -293,7 +293,7 @@
    "fetched": 1,
    "matched": 0,
    "error": null,
-   "seconds": 0.7,
+   "seconds": 1.0,
    "rejected": {
     "excluded": 1
    }
@@ -303,12 +303,12 @@
    "kind": "greenhouse",
    "company": "Agoda",
    "ok": true,
-   "fetched": 328,
+   "fetched": 329,
    "matched": 0,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.5,
    "rejected": {
-    "not malaysia": 304,
+    "not malaysia": 305,
     "not internship": 24
    }
   },
@@ -320,7 +320,7 @@
    "fetched": 382,
    "matched": 1,
    "error": null,
-   "seconds": 17.9,
+   "seconds": 18.5,
    "rejected": {
     "not malaysia": 378,
     "not internship": 3
@@ -334,7 +334,7 @@
    "fetched": 350,
    "matched": 1,
    "error": null,
-   "seconds": 14.3,
+   "seconds": 16.2,
    "rejected": {
     "not malaysia": 336,
     "not internship": 10,
@@ -349,7 +349,7 @@
    "fetched": 156,
    "matched": 5,
    "error": null,
-   "seconds": 9.9,
+   "seconds": 9.1,
    "rejected": {
     "no tech category": 10,
     "not internship": 122,
@@ -364,7 +364,7 @@
    "fetched": 40,
    "matched": 2,
    "error": null,
-   "seconds": 1.7,
+   "seconds": 1.6,
    "rejected": {
     "not internship": 37,
     "excluded": 1
@@ -400,7 +400,7 @@
    "fetched": 119,
    "matched": 0,
    "error": null,
-   "seconds": 7.9,
+   "seconds": 5.5,
    "rejected": {
     "not internship": 118,
     "not malaysia": 1
@@ -414,7 +414,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 8.5,
+   "seconds": 9.3,
    "rejected": {}
   },
   {
