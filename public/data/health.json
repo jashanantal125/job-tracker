@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-11-29T02:33+00:00",
- "sources_ok": 12,
- "sources_failed": 27,
+ "checked_at": "2026-11-29T10:54+00:00",
+ "sources_ok": 11,
+ "sources_failed": 28,
  "active_jobs": 31,
  "new_this_run": 0,
  "sources": [
@@ -52,7 +52,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=software&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
+   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
    "seconds": null
   },
   {
@@ -72,7 +72,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 422 for https://amd.wd1.myworkdayjobs.com/wday/cxs/amd/External/jobs",
+   "error": "HttpError: HTTP 429 for https://amd.wd1.myworkdayjobs.com/wday/cxs/amd/External/jobs",
    "seconds": null
   },
   {
@@ -232,7 +232,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 422 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "HttpError: HTTP 429 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "seconds": null
   },
   {
@@ -252,7 +252,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "DeadlineExceeded: run deadline reached",
+   "error": "HttpError: HTTP 429 for https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs",
    "seconds": null
   },
   {
@@ -276,6 +276,16 @@
    "seconds": null
   },
   {
+   "source": "workday:Unilever",
+   "kind": "workday",
+   "company": "Unilever",
+   "ok": false,
+   "fetched": 0,
+   "matched": 0,
+   "error": "HttpError: HTTP 429 for https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
+   "seconds": null
+  },
+  {
    "source": "amazon:Amazon / AWS",
    "kind": "amazon",
    "company": "Amazon / AWS",
@@ -283,7 +293,7 @@
    "fetched": 1,
    "matched": 0,
    "error": null,
-   "seconds": 0.8,
+   "seconds": 0.7,
    "rejected": {
     "excluded": 1
    }
@@ -296,7 +306,7 @@
    "fetched": 328,
    "matched": 0,
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.6,
    "rejected": {
     "not malaysia": 304,
     "not internship": 24
@@ -307,12 +317,12 @@
    "kind": "oracle",
    "company": "Oracle",
    "ok": true,
-   "fetched": 383,
+   "fetched": 382,
    "matched": 1,
    "error": null,
-   "seconds": 17.2,
+   "seconds": 17.9,
    "rejected": {
-    "not malaysia": 379,
+    "not malaysia": 378,
     "not internship": 3
    }
   },
@@ -324,7 +334,7 @@
    "fetched": 350,
    "matched": 1,
    "error": null,
-   "seconds": 13.9,
+   "seconds": 14.3,
    "rejected": {
     "not malaysia": 336,
     "not internship": 10,
@@ -339,7 +349,7 @@
    "fetched": 156,
    "matched": 5,
    "error": null,
-   "seconds": 7.7,
+   "seconds": 9.9,
    "rejected": {
     "no tech category": 10,
     "not internship": 122,
@@ -354,7 +364,7 @@
    "fetched": 40,
    "matched": 2,
    "error": null,
-   "seconds": 1.3,
+   "seconds": 1.7,
    "rejected": {
     "not internship": 37,
     "excluded": 1
@@ -368,7 +378,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "rejected": {}
   },
   {
@@ -379,7 +389,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "rejected": {}
   },
   {
@@ -390,7 +400,7 @@
    "fetched": 119,
    "matched": 0,
    "error": null,
-   "seconds": 5.0,
+   "seconds": 7.9,
    "rejected": {
     "not internship": 118,
     "not malaysia": 1
@@ -404,7 +414,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 9.9,
+   "seconds": 8.5,
    "rejected": {}
   },
   {
@@ -415,21 +425,8 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 1.6,
+   "seconds": 1.5,
    "rejected": {}
-  },
-  {
-   "source": "workday:Unilever",
-   "kind": "workday",
-   "company": "Unilever",
-   "ok": true,
-   "fetched": 6,
-   "matched": 0,
-   "error": null,
-   "seconds": 2.3,
-   "rejected": {
-    "not internship": 6
-   }
   }
  ],
  "companies": [
