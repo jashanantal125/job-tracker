@@ -1,8 +1,8 @@
 {
- "checked_at": "2026-11-29T19:07+00:00",
- "sources_ok": 11,
- "sources_failed": 28,
- "active_jobs": 31,
+ "checked_at": "2026-11-30T01:34+00:00",
+ "sources_ok": 15,
+ "sources_failed": 24,
+ "active_jobs": 30,
  "new_this_run": 0,
  "sources": [
   {
@@ -52,7 +52,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
+   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
    "seconds": null
   },
   {
@@ -72,7 +72,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://amd.wd1.myworkdayjobs.com/wday/cxs/amd/External/jobs",
+   "error": "HttpError: HTTP 422 for https://amd.wd1.myworkdayjobs.com/wday/cxs/amd/External/jobs",
    "seconds": null
   },
   {
@@ -83,16 +83,6 @@
    "fetched": 0,
    "matched": 0,
    "error": "HttpError: HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
-   "seconds": null
-  },
-  {
-   "source": "workday:Broadcom",
-   "kind": "workday",
-   "company": "Broadcom",
-   "ok": false,
-   "fetched": 0,
-   "matched": 0,
-   "error": "HttpError: HTTP 429 for https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
    "seconds": null
   },
   {
@@ -122,27 +112,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs",
-   "seconds": null
-  },
-  {
-   "source": "workday:HP",
-   "kind": "workday",
-   "company": "HP",
-   "ok": false,
-   "fetched": 0,
-   "matched": 0,
-   "error": "HttpError: HTTP 429 for https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
-   "seconds": null
-  },
-  {
-   "source": "workday:Hewlett Packard Enterprise",
-   "kind": "workday",
-   "company": "Hewlett Packard Enterprise",
-   "ok": false,
-   "fetched": 0,
-   "matched": 0,
-   "error": "HttpError: HTTP 429 for https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs",
+   "error": "HttpError: HTTP 422 for https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs",
    "seconds": null
   },
   {
@@ -172,7 +142,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://keysight.wd5.myworkdayjobs.com/wday/cxs/keysight/Keysight/jobs",
+   "error": "HttpError: HTTP 422 for https://keysight.wd5.myworkdayjobs.com/wday/cxs/keysight/Keysight/jobs",
    "seconds": null
   },
   {
@@ -192,17 +162,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
-   "seconds": null
-  },
-  {
-   "source": "workday:Mastercard",
-   "kind": "workday",
-   "company": "Mastercard",
-   "ok": false,
-   "fetched": 0,
-   "matched": 0,
-   "error": "HttpError: HTTP 429 for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
+   "error": "HttpError: HTTP 422 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
    "seconds": null
   },
   {
@@ -232,7 +192,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 422 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "HttpError: HTTP 429 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "seconds": null
   },
   {
@@ -252,7 +212,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs",
+   "error": "DeadlineExceeded: run deadline reached",
    "seconds": null
   },
   {
@@ -293,7 +253,7 @@
    "fetched": 1,
    "matched": 0,
    "error": null,
-   "seconds": 1.0,
+   "seconds": 1.1,
    "rejected": {
     "excluded": 1
    }
@@ -303,12 +263,12 @@
    "kind": "greenhouse",
    "company": "Agoda",
    "ok": true,
-   "fetched": 329,
+   "fetched": 328,
    "matched": 0,
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.6,
    "rejected": {
-    "not malaysia": 305,
+    "not malaysia": 304,
     "not internship": 24
    }
   },
@@ -317,12 +277,12 @@
    "kind": "oracle",
    "company": "Oracle",
    "ok": true,
-   "fetched": 382,
+   "fetched": 381,
    "matched": 1,
    "error": null,
-   "seconds": 18.5,
+   "seconds": 18.6,
    "rejected": {
-    "not malaysia": 378,
+    "not malaysia": 377,
     "not internship": 3
    }
   },
@@ -331,12 +291,12 @@
    "kind": "oracle",
    "company": "Texas Instruments",
    "ok": true,
-   "fetched": 350,
+   "fetched": 346,
    "matched": 1,
    "error": null,
-   "seconds": 16.2,
+   "seconds": 15.0,
    "rejected": {
-    "not malaysia": 336,
+    "not malaysia": 332,
     "not internship": 10,
     "excluded": 3
    }
@@ -346,13 +306,13 @@
    "kind": "smartrecruiters",
    "company": "Bosch",
    "ok": true,
-   "fetched": 156,
+   "fetched": 154,
    "matched": 5,
    "error": null,
-   "seconds": 9.1,
+   "seconds": 9.2,
    "rejected": {
     "no tech category": 10,
-    "not internship": 122,
+    "not internship": 120,
     "excluded": 19
    }
   },
@@ -364,7 +324,7 @@
    "fetched": 40,
    "matched": 2,
    "error": null,
-   "seconds": 1.6,
+   "seconds": 1.5,
    "rejected": {
     "not internship": 37,
     "excluded": 1
@@ -389,7 +349,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "rejected": {}
   },
   {
@@ -400,7 +360,7 @@
    "fetched": 119,
    "matched": 0,
    "error": null,
-   "seconds": 5.5,
+   "seconds": 6.6,
    "rejected": {
     "not internship": 118,
     "not malaysia": 1
@@ -414,7 +374,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 9.3,
+   "seconds": 10.9,
    "rejected": {}
   },
   {
@@ -425,8 +385,62 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 1.5,
+   "seconds": 1.6,
    "rejected": {}
+  },
+  {
+   "source": "workday:Broadcom",
+   "kind": "workday",
+   "company": "Broadcom",
+   "ok": true,
+   "fetched": 17,
+   "matched": 0,
+   "error": null,
+   "seconds": 0.6,
+   "rejected": {
+    "not internship": 17
+   }
+  },
+  {
+   "source": "workday:HP",
+   "kind": "workday",
+   "company": "HP",
+   "ok": true,
+   "fetched": 40,
+   "matched": 0,
+   "error": null,
+   "seconds": 11.4,
+   "rejected": {
+    "not internship": 37,
+    "excluded": 1,
+    "no tech category": 2
+   }
+  },
+  {
+   "source": "workday:Hewlett Packard Enterprise",
+   "kind": "workday",
+   "company": "Hewlett Packard Enterprise",
+   "ok": true,
+   "fetched": 22,
+   "matched": 0,
+   "error": null,
+   "seconds": 3.1,
+   "rejected": {
+    "not internship": 22
+   }
+  },
+  {
+   "source": "workday:Mastercard",
+   "kind": "workday",
+   "company": "Mastercard",
+   "ok": true,
+   "fetched": 10,
+   "matched": 0,
+   "error": null,
+   "seconds": 3.2,
+   "rejected": {
+    "not internship": 10
+   }
   }
  ],
  "companies": [
