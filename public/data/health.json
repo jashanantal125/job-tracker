@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-05T17:53+00:00",
- "sources_ok": 12,
- "sources_failed": 27,
+ "checked_at": "2026-12-05T23:57+00:00",
+ "sources_ok": 15,
+ "sources_failed": 24,
  "active_jobs": 32,
  "new_this_run": 0,
  "sources": [
@@ -52,7 +52,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
+   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
    "seconds": null
   },
   {
@@ -72,7 +72,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 422 for https://amd.wd1.myworkdayjobs.com/wday/cxs/amd/External/jobs",
+   "error": "HttpError: HTTP 429 for https://amd.wd1.myworkdayjobs.com/wday/cxs/amd/External/jobs",
    "seconds": null
   },
   {
@@ -122,27 +122,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs",
-   "seconds": null
-  },
-  {
-   "source": "workday:HP",
-   "kind": "workday",
-   "company": "HP",
-   "ok": false,
-   "fetched": 0,
-   "matched": 0,
-   "error": "HttpError: HTTP 429 for https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
-   "seconds": null
-  },
-  {
-   "source": "workday:Hewlett Packard Enterprise",
-   "kind": "workday",
-   "company": "Hewlett Packard Enterprise",
-   "ok": false,
-   "fetched": 0,
-   "matched": 0,
-   "error": "HttpError: HTTP 429 for https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs",
+   "error": "HttpError: HTTP 422 for https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs",
    "seconds": null
   },
   {
@@ -193,16 +173,6 @@
    "fetched": 0,
    "matched": 0,
    "error": "HttpError: HTTP 429 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
-   "seconds": null
-  },
-  {
-   "source": "workday:Mastercard",
-   "kind": "workday",
-   "company": "Mastercard",
-   "ok": false,
-   "fetched": 0,
-   "matched": 0,
-   "error": "HttpError: HTTP 429 for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
    "seconds": null
   },
   {
@@ -283,7 +253,7 @@
    "fetched": 4,
    "matched": 3,
    "error": null,
-   "seconds": 1.3,
+   "seconds": 0.6,
    "rejected": {
     "excluded": 1
    }
@@ -296,7 +266,7 @@
    "fetched": 329,
    "matched": 0,
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.4,
    "rejected": {
     "not malaysia": 303,
     "not internship": 26
@@ -307,12 +277,12 @@
    "kind": "oracle",
    "company": "Oracle",
    "ok": true,
-   "fetched": 405,
+   "fetched": 404,
    "matched": 1,
    "error": null,
-   "seconds": 19.9,
+   "seconds": 19.0,
    "rejected": {
-    "not malaysia": 403,
+    "not malaysia": 402,
     "not internship": 1
    }
   },
@@ -339,7 +309,7 @@
    "fetched": 151,
    "matched": 5,
    "error": null,
-   "seconds": 8.4,
+   "seconds": 7.7,
    "rejected": {
     "not internship": 118,
     "no tech category": 9,
@@ -390,7 +360,7 @@
    "fetched": 117,
    "matched": 0,
    "error": null,
-   "seconds": 5.2,
+   "seconds": 4.6,
    "rejected": {
     "not internship": 116,
     "not malaysia": 1
@@ -404,7 +374,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 10.0,
+   "seconds": 8.9,
    "rejected": {}
   },
   {
@@ -415,8 +385,49 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 1.4,
+   "seconds": 1.2,
    "rejected": {}
+  },
+  {
+   "source": "workday:HP",
+   "kind": "workday",
+   "company": "HP",
+   "ok": true,
+   "fetched": 38,
+   "matched": 0,
+   "error": null,
+   "seconds": 14.7,
+   "rejected": {
+    "not internship": 35,
+    "excluded": 1,
+    "no tech category": 2
+   }
+  },
+  {
+   "source": "workday:Hewlett Packard Enterprise",
+   "kind": "workday",
+   "company": "Hewlett Packard Enterprise",
+   "ok": true,
+   "fetched": 23,
+   "matched": 0,
+   "error": null,
+   "seconds": 2.6,
+   "rejected": {
+    "not internship": 23
+   }
+  },
+  {
+   "source": "workday:Mastercard",
+   "kind": "workday",
+   "company": "Mastercard",
+   "ok": true,
+   "fetched": 7,
+   "matched": 0,
+   "error": null,
+   "seconds": 6.2,
+   "rejected": {
+    "not internship": 7
+   }
   },
   {
    "source": "workday:Salesforce",
@@ -426,7 +437,7 @@
    "fetched": 610,
    "matched": 0,
    "error": null,
-   "seconds": 34.2,
+   "seconds": 33.2,
    "rejected": {
     "not malaysia": 610
    }
