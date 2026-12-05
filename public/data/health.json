@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-05T08:55+00:00",
+ "checked_at": "2026-12-05T17:53+00:00",
  "sources_ok": 12,
  "sources_failed": 27,
  "active_jobs": 32,
@@ -52,7 +52,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=product&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
+   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
    "seconds": null
   },
   {
@@ -102,7 +102,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "error": "HttpError: HTTP 429 for https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs",
    "seconds": null
   },
   {
@@ -112,7 +112,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "error": "HttpError: HTTP 429 for https://dxctechnology.wd1.myworkdayjobs.com/wday/cxs/dxctechnology/DXCJobs/jobs",
    "seconds": null
   },
   {
@@ -122,7 +122,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 422 for https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs",
+   "error": "HttpError: HTTP 429 for https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs",
    "seconds": null
   },
   {
@@ -132,7 +132,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "error": "HttpError: HTTP 429 for https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
    "seconds": null
   },
   {
@@ -142,7 +142,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "error": "HttpError: HTTP 429 for https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs",
    "seconds": null
   },
   {
@@ -162,7 +162,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "error": "HttpError: HTTP 429 for https://jabil.wd5.myworkdayjobs.com/wday/cxs/jabil/Jabil_Careers/jobs",
    "seconds": null
   },
   {
@@ -192,7 +192,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 422 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
+   "error": "HttpError: HTTP 429 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
    "seconds": null
   },
   {
@@ -202,7 +202,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "error": "HttpError: HTTP 429 for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
    "seconds": null
   },
   {
@@ -212,7 +212,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "error": "HttpError: HTTP 429 for https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs",
    "seconds": null
   },
   {
@@ -232,7 +232,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 422 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "HttpError: HTTP 429 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "seconds": null
   },
   {
@@ -242,7 +242,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "error": "HttpError: HTTP 429 for https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs",
    "seconds": null
   },
   {
@@ -262,7 +262,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "error": "HttpError: HTTP 429 for https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs",
    "seconds": null
   },
   {
@@ -272,7 +272,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "error": "HttpError: HTTP 429 for https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seconds": null
   },
   {
@@ -293,12 +293,12 @@
    "kind": "greenhouse",
    "company": "Agoda",
    "ok": true,
-   "fetched": 330,
+   "fetched": 329,
    "matched": 0,
    "error": null,
    "seconds": 0.5,
    "rejected": {
-    "not malaysia": 304,
+    "not malaysia": 303,
     "not internship": 26
    }
   },
@@ -307,12 +307,12 @@
    "kind": "oracle",
    "company": "Oracle",
    "ok": true,
-   "fetched": 404,
+   "fetched": 405,
    "matched": 1,
    "error": null,
-   "seconds": 18.4,
+   "seconds": 19.9,
    "rejected": {
-    "not malaysia": 402,
+    "not malaysia": 403,
     "not internship": 1
    }
   },
@@ -324,7 +324,7 @@
    "fetched": 341,
    "matched": 1,
    "error": null,
-   "seconds": 13.5,
+   "seconds": 14.1,
    "rejected": {
     "not malaysia": 328,
     "not internship": 10,
@@ -339,7 +339,7 @@
    "fetched": 151,
    "matched": 5,
    "error": null,
-   "seconds": 10.2,
+   "seconds": 8.4,
    "rejected": {
     "not internship": 118,
     "no tech category": 9,
@@ -354,7 +354,7 @@
    "fetched": 39,
    "matched": 2,
    "error": null,
-   "seconds": 1.7,
+   "seconds": 1.4,
    "rejected": {
     "not internship": 36,
     "excluded": 1
@@ -390,7 +390,7 @@
    "fetched": 117,
    "matched": 0,
    "error": null,
-   "seconds": 7.7,
+   "seconds": 5.2,
    "rejected": {
     "not internship": 116,
     "not malaysia": 1
@@ -404,7 +404,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 9.7,
+   "seconds": 10.0,
    "rejected": {}
   },
   {
@@ -415,7 +415,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 1.6,
+   "seconds": 1.4,
    "rejected": {}
   },
   {
@@ -426,7 +426,7 @@
    "fetched": 610,
    "matched": 0,
    "error": null,
-   "seconds": 24.2,
+   "seconds": 34.2,
    "rejected": {
     "not malaysia": 610
    }
