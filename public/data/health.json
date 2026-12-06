@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-05T23:57+00:00",
- "sources_ok": 15,
- "sources_failed": 24,
+ "checked_at": "2026-12-06T07:11+00:00",
+ "sources_ok": 14,
+ "sources_failed": 25,
  "active_jobs": 32,
  "new_this_run": 0,
  "sources": [
@@ -52,7 +52,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
+   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
    "seconds": null
   },
   {
@@ -72,7 +72,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://amd.wd1.myworkdayjobs.com/wday/cxs/amd/External/jobs",
+   "error": "HttpError: HTTP 422 for https://amd.wd1.myworkdayjobs.com/wday/cxs/amd/External/jobs",
    "seconds": null
   },
   {
@@ -126,6 +126,16 @@
    "seconds": null
   },
   {
+   "source": "workday:Hewlett Packard Enterprise",
+   "kind": "workday",
+   "company": "Hewlett Packard Enterprise",
+   "ok": false,
+   "fetched": 0,
+   "matched": 0,
+   "error": "HttpError: HTTP 429 for https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs",
+   "seconds": null
+  },
+  {
    "source": "workday:Intel",
    "kind": "workday",
    "company": "Intel",
@@ -172,7 +182,17 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
+   "error": "HttpError: HTTP 422 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
+   "seconds": null
+  },
+  {
+   "source": "workday:Mastercard",
+   "kind": "workday",
+   "company": "Mastercard",
+   "ok": false,
+   "fetched": 0,
+   "matched": 0,
+   "error": "HttpError: HTTP 429 for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
    "seconds": null
   },
   {
@@ -202,7 +222,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "HttpError: HTTP 422 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "seconds": null
   },
   {
@@ -226,16 +246,6 @@
    "seconds": null
   },
   {
-   "source": "workday:Shell",
-   "kind": "workday",
-   "company": "Shell",
-   "ok": false,
-   "fetched": 0,
-   "matched": 0,
-   "error": "HttpError: HTTP 429 for https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs",
-   "seconds": null
-  },
-  {
    "source": "workday:Unilever",
    "kind": "workday",
    "company": "Unilever",
@@ -253,7 +263,7 @@
    "fetched": 4,
    "matched": 3,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 1.0,
    "rejected": {
     "excluded": 1
    }
@@ -266,7 +276,7 @@
    "fetched": 329,
    "matched": 0,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.6,
    "rejected": {
     "not malaysia": 303,
     "not internship": 26
@@ -277,12 +287,12 @@
    "kind": "oracle",
    "company": "Oracle",
    "ok": true,
-   "fetched": 404,
+   "fetched": 408,
    "matched": 1,
    "error": null,
-   "seconds": 19.0,
+   "seconds": 19.5,
    "rejected": {
-    "not malaysia": 402,
+    "not malaysia": 406,
     "not internship": 1
    }
   },
@@ -294,7 +304,7 @@
    "fetched": 341,
    "matched": 1,
    "error": null,
-   "seconds": 14.1,
+   "seconds": 15.1,
    "rejected": {
     "not malaysia": 328,
     "not internship": 10,
@@ -309,7 +319,7 @@
    "fetched": 151,
    "matched": 5,
    "error": null,
-   "seconds": 7.7,
+   "seconds": 10.3,
    "rejected": {
     "not internship": 118,
     "no tech category": 9,
@@ -324,7 +334,7 @@
    "fetched": 39,
    "matched": 2,
    "error": null,
-   "seconds": 1.4,
+   "seconds": 1.7,
    "rejected": {
     "not internship": 36,
     "excluded": 1
@@ -338,7 +348,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "rejected": {}
   },
   {
@@ -349,7 +359,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "rejected": {}
   },
   {
@@ -360,7 +370,7 @@
    "fetched": 117,
    "matched": 0,
    "error": null,
-   "seconds": 4.6,
+   "seconds": 6.1,
    "rejected": {
     "not internship": 116,
     "not malaysia": 1
@@ -374,7 +384,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 8.9,
+   "seconds": 9.3,
    "rejected": {}
   },
   {
@@ -385,7 +395,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 1.2,
+   "seconds": 1.4,
    "rejected": {}
   },
   {
@@ -396,37 +406,11 @@
    "fetched": 38,
    "matched": 0,
    "error": null,
-   "seconds": 14.7,
+   "seconds": 10.9,
    "rejected": {
     "not internship": 35,
     "excluded": 1,
     "no tech category": 2
-   }
-  },
-  {
-   "source": "workday:Hewlett Packard Enterprise",
-   "kind": "workday",
-   "company": "Hewlett Packard Enterprise",
-   "ok": true,
-   "fetched": 23,
-   "matched": 0,
-   "error": null,
-   "seconds": 2.6,
-   "rejected": {
-    "not internship": 23
-   }
-  },
-  {
-   "source": "workday:Mastercard",
-   "kind": "workday",
-   "company": "Mastercard",
-   "ok": true,
-   "fetched": 7,
-   "matched": 0,
-   "error": null,
-   "seconds": 6.2,
-   "rejected": {
-    "not internship": 7
    }
   },
   {
@@ -437,9 +421,23 @@
    "fetched": 610,
    "matched": 0,
    "error": null,
-   "seconds": 33.2,
+   "seconds": 30.0,
    "rejected": {
     "not malaysia": 610
+   }
+  },
+  {
+   "source": "workday:Shell",
+   "kind": "workday",
+   "company": "Shell",
+   "ok": true,
+   "fetched": 5,
+   "matched": 1,
+   "error": null,
+   "seconds": 13.3,
+   "rejected": {
+    "not internship": 3,
+    "excluded": 1
    }
   }
  ],
