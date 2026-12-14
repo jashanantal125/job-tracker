@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-14T01:17+00:00",
- "sources_ok": 12,
- "sources_failed": 27,
- "active_jobs": 33,
- "new_this_run": 0,
+ "checked_at": "2026-12-14T16:17+00:00",
+ "sources_ok": 13,
+ "sources_failed": 26,
+ "active_jobs": 34,
+ "new_this_run": 1,
  "sources": [
   {
    "source": "eightfold:Microsoft",
@@ -122,7 +122,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs",
+   "error": "HttpError: HTTP 422 for https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs",
    "seconds": null
   },
   {
@@ -192,7 +192,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 422 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
+   "error": "HttpError: HTTP 429 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
    "seconds": null
   },
   {
@@ -232,7 +232,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "HttpError: HTTP 422 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "seconds": null
   },
   {
@@ -253,16 +253,6 @@
    "fetched": 0,
    "matched": 0,
    "error": "HttpError: HTTP 429 for https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs",
-   "seconds": null
-  },
-  {
-   "source": "workday:Shell",
-   "kind": "workday",
-   "company": "Shell",
-   "ok": false,
-   "fetched": 0,
-   "matched": 0,
-   "error": "HttpError: HTTP 429 for https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs",
    "seconds": null
   },
   {
@@ -293,13 +283,13 @@
    "kind": "greenhouse",
    "company": "Agoda",
    "ok": true,
-   "fetched": 309,
+   "fetched": 303,
    "matched": 0,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.4,
    "rejected": {
-    "not malaysia": 282,
-    "not internship": 27
+    "not malaysia": 279,
+    "not internship": 24
    }
   },
   {
@@ -307,12 +297,12 @@
    "kind": "oracle",
    "company": "Oracle",
    "ok": true,
-   "fetched": 430,
+   "fetched": 414,
    "matched": 1,
    "error": null,
-   "seconds": 20.7,
+   "seconds": 20.2,
    "rejected": {
-    "not malaysia": 421,
+    "not malaysia": 405,
     "not internship": 8
    }
   },
@@ -321,13 +311,13 @@
    "kind": "oracle",
    "company": "Texas Instruments",
    "ok": true,
-   "fetched": 332,
+   "fetched": 335,
    "matched": 1,
    "error": null,
-   "seconds": 13.7,
+   "seconds": 13.5,
    "rejected": {
-    "not malaysia": 320,
-    "not internship": 10,
+    "not malaysia": 321,
+    "not internship": 12,
     "excluded": 1
    }
   },
@@ -337,11 +327,11 @@
    "company": "Bosch",
    "ok": true,
    "fetched": 158,
-   "matched": 6,
+   "matched": 7,
    "error": null,
-   "seconds": 8.8,
+   "seconds": 9.0,
    "rejected": {
-    "not internship": 124,
+    "not internship": 123,
     "excluded": 20,
     "no tech category": 8
    }
@@ -351,12 +341,12 @@
    "kind": "smartrecruiters",
    "company": "Experian",
    "ok": true,
-   "fetched": 37,
+   "fetched": 36,
    "matched": 2,
    "error": null,
-   "seconds": 1.5,
+   "seconds": 1.4,
    "rejected": {
-    "not internship": 34,
+    "not internship": 33,
     "excluded": 1
    }
   },
@@ -368,7 +358,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "rejected": {}
   },
   {
@@ -379,7 +369,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "rejected": {}
   },
   {
@@ -387,12 +377,12 @@
    "kind": "successfactors",
    "company": "EY",
    "ok": true,
-   "fetched": 118,
+   "fetched": 115,
    "matched": 0,
    "error": null,
-   "seconds": 6.7,
+   "seconds": 6.1,
    "rejected": {
-    "not internship": 117,
+    "not internship": 114,
     "not malaysia": 1
    }
   },
@@ -404,7 +394,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 9.2,
+   "seconds": 9.0,
    "rejected": {}
   },
   {
@@ -426,9 +416,23 @@
    "fetched": 609,
    "matched": 0,
    "error": null,
-   "seconds": 33.4,
+   "seconds": 36.4,
    "rejected": {
     "not malaysia": 609
+   }
+  },
+  {
+   "source": "workday:Shell",
+   "kind": "workday",
+   "company": "Shell",
+   "ok": true,
+   "fetched": 8,
+   "matched": 0,
+   "error": null,
+   "seconds": 16.1,
+   "rejected": {
+    "not internship": 7,
+    "no tech category": 1
    }
   }
  ],
