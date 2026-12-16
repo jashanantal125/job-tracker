@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-16T06:26+00:00",
- "sources_ok": 12,
- "sources_failed": 27,
+ "checked_at": "2026-12-16T17:30+00:00",
+ "sources_ok": 13,
+ "sources_failed": 26,
  "active_jobs": 34,
  "new_this_run": 0,
  "sources": [
@@ -52,7 +52,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
+   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=consulting&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
    "seconds": null
   },
   {
@@ -72,7 +72,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://amd.wd1.myworkdayjobs.com/wday/cxs/amd/External/jobs",
+   "error": "HttpError: HTTP 422 for https://amd.wd1.myworkdayjobs.com/wday/cxs/amd/External/jobs",
    "seconds": null
   },
   {
@@ -83,16 +83,6 @@
    "fetched": 0,
    "matched": 0,
    "error": "HttpError: HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
-   "seconds": null
-  },
-  {
-   "source": "workday:Broadcom",
-   "kind": "workday",
-   "company": "Broadcom",
-   "ok": false,
-   "fetched": 0,
-   "matched": 0,
-   "error": "HttpError: HTTP 429 for https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
    "seconds": null
   },
   {
@@ -122,7 +112,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs",
+   "error": "HttpError: HTTP 422 for https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs",
    "seconds": null
   },
   {
@@ -172,7 +162,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 422 for https://keysight.wd5.myworkdayjobs.com/wday/cxs/keysight/Keysight/jobs",
+   "error": "HttpError: HTTP 429 for https://keysight.wd5.myworkdayjobs.com/wday/cxs/keysight/Keysight/jobs",
    "seconds": null
   },
   {
@@ -192,7 +182,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
+   "error": "HttpError: HTTP 422 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
    "seconds": null
   },
   {
@@ -232,7 +222,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "HttpError: HTTP 422 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "seconds": null
   },
   {
@@ -283,7 +273,7 @@
    "fetched": 5,
    "matched": 4,
    "error": null,
-   "seconds": 0.9,
+   "seconds": 0.8,
    "rejected": {
     "excluded": 1
    }
@@ -293,12 +283,12 @@
    "kind": "greenhouse",
    "company": "Agoda",
    "ok": true,
-   "fetched": 309,
+   "fetched": 306,
    "matched": 0,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.5,
    "rejected": {
-    "not malaysia": 282,
+    "not malaysia": 279,
     "not internship": 27
    }
   },
@@ -307,12 +297,12 @@
    "kind": "oracle",
    "company": "Oracle",
    "ok": true,
-   "fetched": 391,
+   "fetched": 404,
    "matched": 1,
    "error": null,
-   "seconds": 19.6,
+   "seconds": 22.9,
    "rejected": {
-    "not malaysia": 387,
+    "not malaysia": 400,
     "not internship": 3
    }
   },
@@ -321,13 +311,13 @@
    "kind": "oracle",
    "company": "Texas Instruments",
    "ok": true,
-   "fetched": 328,
+   "fetched": 329,
    "matched": 1,
    "error": null,
-   "seconds": 13.5,
+   "seconds": 14.4,
    "rejected": {
-    "not malaysia": 310,
-    "not internship": 12,
+    "not internship": 14,
+    "not malaysia": 309,
     "excluded": 5
    }
   },
@@ -339,7 +329,7 @@
    "fetched": 159,
    "matched": 7,
    "error": null,
-   "seconds": 13.0,
+   "seconds": 10.2,
    "rejected": {
     "not internship": 125,
     "excluded": 19,
@@ -354,7 +344,7 @@
    "fetched": 35,
    "matched": 2,
    "error": null,
-   "seconds": 1.5,
+   "seconds": 1.4,
    "rejected": {
     "not internship": 32,
     "excluded": 1
@@ -368,7 +358,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "rejected": {}
   },
   {
@@ -390,7 +380,7 @@
    "fetched": 115,
    "matched": 0,
    "error": null,
-   "seconds": 8.0,
+   "seconds": 10.4,
    "rejected": {
     "not internship": 114,
     "not malaysia": 1
@@ -404,7 +394,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 10.1,
+   "seconds": 9.3,
    "rejected": {}
   },
   {
@@ -415,20 +405,33 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 21.4,
+   "seconds": 1.4,
    "rejected": {}
+  },
+  {
+   "source": "workday:Broadcom",
+   "kind": "workday",
+   "company": "Broadcom",
+   "ok": true,
+   "fetched": 13,
+   "matched": 0,
+   "error": null,
+   "seconds": 5.5,
+   "rejected": {
+    "not internship": 13
+   }
   },
   {
    "source": "workday:Salesforce",
    "kind": "workday",
    "company": "Salesforce",
    "ok": true,
-   "fetched": 609,
+   "fetched": 608,
    "matched": 0,
    "error": null,
-   "seconds": 32.2,
+   "seconds": 38.0,
    "rejected": {
-    "not malaysia": 609
+    "not malaysia": 608
    }
   }
  ],
