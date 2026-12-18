@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-18T17:50+00:00",
- "sources_ok": 17,
- "sources_failed": 22,
+ "checked_at": "2026-12-18T21:50+00:00",
+ "sources_ok": 15,
+ "sources_failed": 24,
  "active_jobs": 33,
  "new_this_run": 0,
  "sources": [
@@ -43,6 +43,16 @@
    "fetched": 0,
    "matched": 0,
    "error": "HttpError: HTTP 404 for https://api.lever.co/v0/postings/grab?mode=json",
+   "seconds": null
+  },
+  {
+   "source": "linkedin",
+   "kind": "linkedin",
+   "company": null,
+   "ok": false,
+   "fetched": 0,
+   "matched": 0,
+   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
    "seconds": null
   },
   {
@@ -116,13 +126,13 @@
    "seconds": null
   },
   {
-   "source": "workday:Hewlett Packard Enterprise",
+   "source": "workday:Intel",
    "kind": "workday",
-   "company": "Hewlett Packard Enterprise",
+   "company": "Intel",
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs",
+   "error": "HttpError: HTTP 429 for https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
    "seconds": null
   },
   {
@@ -162,7 +172,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 422 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
+   "error": "HttpError: HTTP 429 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
    "seconds": null
   },
   {
@@ -212,7 +222,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "DeadlineExceeded: run deadline reached",
+   "error": "HttpError: HTTP 429 for https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs",
    "seconds": null
   },
   {
@@ -226,6 +236,16 @@
    "seconds": null
   },
   {
+   "source": "workday:Unilever",
+   "kind": "workday",
+   "company": "Unilever",
+   "ok": false,
+   "fetched": 0,
+   "matched": 0,
+   "error": "HttpError: HTTP 429 for https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
+   "seconds": null
+  },
+  {
    "source": "amazon:Amazon / AWS",
    "kind": "amazon",
    "company": "Amazon / AWS",
@@ -233,7 +253,7 @@
    "fetched": 5,
    "matched": 4,
    "error": null,
-   "seconds": 1.3,
+   "seconds": 1.1,
    "rejected": {
     "excluded": 1
    }
@@ -246,24 +266,10 @@
    "fetched": 301,
    "matched": 0,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.5,
    "rejected": {
     "not malaysia": 274,
     "not internship": 27
-   }
-  },
-  {
-   "source": "linkedin",
-   "kind": "linkedin",
-   "company": null,
-   "ok": true,
-   "fetched": 58,
-   "matched": 0,
-   "error": null,
-   "seconds": 2.9,
-   "rejected": {
-    "not an MNC": 45,
-    "not internship": 13
    }
   },
   {
@@ -271,12 +277,12 @@
    "kind": "oracle",
    "company": "Oracle",
    "ok": true,
-   "fetched": 395,
+   "fetched": 393,
    "matched": 1,
    "error": null,
-   "seconds": 25.4,
+   "seconds": 25.2,
    "rejected": {
-    "not malaysia": 392,
+    "not malaysia": 390,
     "not internship": 2
    }
   },
@@ -285,12 +291,12 @@
    "kind": "oracle",
    "company": "Texas Instruments",
    "ok": true,
-   "fetched": 304,
+   "fetched": 300,
    "matched": 1,
    "error": null,
-   "seconds": 13.3,
+   "seconds": 13.0,
    "rejected": {
-    "not malaysia": 284,
+    "not malaysia": 280,
     "not internship": 14,
     "excluded": 5
    }
@@ -303,7 +309,7 @@
    "fetched": 163,
    "matched": 7,
    "error": null,
-   "seconds": 10.1,
+   "seconds": 9.7,
    "rejected": {
     "not internship": 129,
     "excluded": 19,
@@ -318,7 +324,7 @@
    "fetched": 35,
    "matched": 2,
    "error": null,
-   "seconds": 1.7,
+   "seconds": 1.6,
    "rejected": {
     "not internship": 32,
     "excluded": 1
@@ -332,7 +338,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "rejected": {}
   },
   {
@@ -343,7 +349,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "rejected": {}
   },
   {
@@ -368,7 +374,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 10.1,
+   "seconds": 11.1,
    "rejected": {}
   },
   {
@@ -379,7 +385,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 1.6,
+   "seconds": 1.8,
    "rejected": {}
   },
   {
@@ -396,18 +402,16 @@
    }
   },
   {
-   "source": "workday:Intel",
+   "source": "workday:Hewlett Packard Enterprise",
    "kind": "workday",
-   "company": "Intel",
+   "company": "Hewlett Packard Enterprise",
    "ok": true,
-   "fetched": 139,
+   "fetched": 29,
    "matched": 0,
    "error": null,
-   "seconds": 41.0,
+   "seconds": 2.8,
    "rejected": {
-    "not internship": 133,
-    "excluded": 4,
-    "no tech category": 2
+    "not internship": 29
    }
   },
   {
@@ -418,7 +422,7 @@
    "fetched": 6,
    "matched": 0,
    "error": null,
-   "seconds": 3.5,
+   "seconds": 2.3,
    "rejected": {
     "not internship": 6
    }
@@ -428,25 +432,12 @@
    "kind": "workday",
    "company": "Salesforce",
    "ok": true,
-   "fetched": 606,
+   "fetched": 607,
    "matched": 0,
    "error": null,
-   "seconds": 34.9,
+   "seconds": 35.3,
    "rejected": {
-    "not malaysia": 606
-   }
-  },
-  {
-   "source": "workday:Unilever",
-   "kind": "workday",
-   "company": "Unilever",
-   "ok": true,
-   "fetched": 10,
-   "matched": 0,
-   "error": null,
-   "seconds": 4.4,
-   "rejected": {
-    "not internship": 10
+    "not malaysia": 607
    }
   }
  ],
