@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-19T20:28+00:00",
- "sources_ok": 14,
- "sources_failed": 25,
+ "checked_at": "2026-12-19T23:22+00:00",
+ "sources_ok": 13,
+ "sources_failed": 26,
  "active_jobs": 33,
  "new_this_run": 0,
  "sources": [
@@ -52,17 +52,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
-   "seconds": null
-  },
-  {
-   "source": "successfactors:EY",
-   "kind": "successfactors",
-   "company": "EY",
-   "ok": false,
-   "fetched": 0,
-   "matched": 0,
-   "error": "HttpError: URLError: <urlopen error timed out> for https://careers.ey.com/search/?q=intern&locationsearch=Malaysia&startrow=0",
+   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
    "seconds": null
   },
   {
@@ -82,7 +72,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 422 for https://amd.wd1.myworkdayjobs.com/wday/cxs/amd/External/jobs",
+   "error": "HttpError: HTTP 429 for https://amd.wd1.myworkdayjobs.com/wday/cxs/amd/External/jobs",
    "seconds": null
   },
   {
@@ -136,6 +126,16 @@
    "seconds": null
   },
   {
+   "source": "workday:HP",
+   "kind": "workday",
+   "company": "HP",
+   "ok": false,
+   "fetched": 0,
+   "matched": 0,
+   "error": "HttpError: HTTP 429 for https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
+   "seconds": null
+  },
+  {
    "source": "workday:Hewlett Packard Enterprise",
    "kind": "workday",
    "company": "Hewlett Packard Enterprise",
@@ -172,7 +172,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 422 for https://keysight.wd5.myworkdayjobs.com/wday/cxs/keysight/Keysight/jobs",
+   "error": "HttpError: HTTP 429 for https://keysight.wd5.myworkdayjobs.com/wday/cxs/keysight/Keysight/jobs",
    "seconds": null
   },
   {
@@ -192,7 +192,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
+   "error": "HttpError: HTTP 422 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
    "seconds": null
   },
   {
@@ -256,6 +256,16 @@
    "seconds": null
   },
   {
+   "source": "workday:Shell",
+   "kind": "workday",
+   "company": "Shell",
+   "ok": false,
+   "fetched": 0,
+   "matched": 0,
+   "error": "HttpError: HTTP 429 for https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs",
+   "seconds": null
+  },
+  {
    "source": "amazon:Amazon / AWS",
    "kind": "amazon",
    "company": "Amazon / AWS",
@@ -263,7 +273,7 @@
    "fetched": 5,
    "matched": 4,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.8,
    "rejected": {
     "excluded": 1
    }
@@ -290,7 +300,7 @@
    "fetched": 379,
    "matched": 1,
    "error": null,
-   "seconds": 18.9,
+   "seconds": 21.7,
    "rejected": {
     "not malaysia": 377,
     "not internship": 1
@@ -304,7 +314,7 @@
    "fetched": 296,
    "matched": 1,
    "error": null,
-   "seconds": 12.7,
+   "seconds": 12.6,
    "rejected": {
     "not malaysia": 276,
     "not internship": 14,
@@ -319,7 +329,7 @@
    "fetched": 162,
    "matched": 7,
    "error": null,
-   "seconds": 11.1,
+   "seconds": 8.3,
    "rejected": {
     "not internship": 128,
     "excluded": 19,
@@ -334,7 +344,7 @@
    "fetched": 34,
    "matched": 2,
    "error": null,
-   "seconds": 1.8,
+   "seconds": 1.4,
    "rejected": {
     "not internship": 31,
     "excluded": 1
@@ -348,7 +358,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "rejected": {}
   },
   {
@@ -359,8 +369,22 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "rejected": {}
+  },
+  {
+   "source": "successfactors:EY",
+   "kind": "successfactors",
+   "company": "EY",
+   "ok": true,
+   "fetched": 117,
+   "matched": 0,
+   "error": null,
+   "seconds": 6.8,
+   "rejected": {
+    "not internship": 116,
+    "not malaysia": 1
+   }
   },
   {
    "source": "successfactors:Petronas",
@@ -370,7 +394,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 9.1,
+   "seconds": 9.6,
    "rejected": {}
   },
   {
@@ -381,23 +405,8 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 1.6,
+   "seconds": 1.3,
    "rejected": {}
-  },
-  {
-   "source": "workday:HP",
-   "kind": "workday",
-   "company": "HP",
-   "ok": true,
-   "fetched": 36,
-   "matched": 0,
-   "error": null,
-   "seconds": 8.3,
-   "rejected": {
-    "not internship": 33,
-    "excluded": 1,
-    "no tech category": 2
-   }
   },
   {
    "source": "workday:Salesforce",
@@ -407,22 +416,9 @@
    "fetched": 607,
    "matched": 0,
    "error": null,
-   "seconds": 22.8,
+   "seconds": 32.9,
    "rejected": {
     "not malaysia": 607
-   }
-  },
-  {
-   "source": "workday:Shell",
-   "kind": "workday",
-   "company": "Shell",
-   "ok": true,
-   "fetched": 5,
-   "matched": 0,
-   "error": null,
-   "seconds": 10.0,
-   "rejected": {
-    "not internship": 5
    }
   },
   {
@@ -433,7 +429,7 @@
    "fetched": 10,
    "matched": 0,
    "error": null,
-   "seconds": 4.8,
+   "seconds": 4.0,
    "rejected": {
     "not internship": 10
    }
