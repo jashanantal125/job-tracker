@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-19T01:09+00:00",
- "sources_ok": 12,
- "sources_failed": 27,
+ "checked_at": "2026-12-19T06:52+00:00",
+ "sources_ok": 11,
+ "sources_failed": 28,
  "active_jobs": 33,
  "new_this_run": 0,
  "sources": [
@@ -52,7 +52,17 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
+   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=software&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
+   "seconds": null
+  },
+  {
+   "source": "successfactors:EY",
+   "kind": "successfactors",
+   "company": "EY",
+   "ok": false,
+   "fetched": 0,
+   "matched": 0,
+   "error": "HttpError: URLError: <urlopen error timed out> for https://careers.ey.com/search/?q=intern&locationsearch=Malaysia&startrow=0",
    "seconds": null
   },
   {
@@ -122,7 +132,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 422 for https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs",
+   "error": "HttpError: HTTP 429 for https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs",
    "seconds": null
   },
   {
@@ -172,7 +182,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://keysight.wd5.myworkdayjobs.com/wday/cxs/keysight/Keysight/jobs",
+   "error": "HttpError: HTTP 422 for https://keysight.wd5.myworkdayjobs.com/wday/cxs/keysight/Keysight/jobs",
    "seconds": null
   },
   {
@@ -192,7 +202,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
+   "error": "HttpError: HTTP 422 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
    "seconds": null
   },
   {
@@ -283,7 +293,7 @@
    "fetched": 5,
    "matched": 4,
    "error": null,
-   "seconds": 0.8,
+   "seconds": 0.5,
    "rejected": {
     "excluded": 1
    }
@@ -296,7 +306,7 @@
    "fetched": 301,
    "matched": 0,
    "error": null,
-   "seconds": 2.3,
+   "seconds": 0.4,
    "rejected": {
     "not malaysia": 274,
     "not internship": 27
@@ -307,12 +317,12 @@
    "kind": "oracle",
    "company": "Oracle",
    "ok": true,
-   "fetched": 381,
+   "fetched": 377,
    "matched": 1,
    "error": null,
-   "seconds": 20.5,
+   "seconds": 20.6,
    "rejected": {
-    "not malaysia": 379,
+    "not malaysia": 375,
     "not internship": 1
    }
   },
@@ -324,7 +334,7 @@
    "fetched": 296,
    "matched": 1,
    "error": null,
-   "seconds": 13.3,
+   "seconds": 11.9,
    "rejected": {
     "not malaysia": 276,
     "not internship": 14,
@@ -336,12 +346,12 @@
    "kind": "smartrecruiters",
    "company": "Bosch",
    "ok": true,
-   "fetched": 163,
+   "fetched": 162,
    "matched": 7,
    "error": null,
-   "seconds": 9.8,
+   "seconds": 10.6,
    "rejected": {
-    "not internship": 129,
+    "not internship": 128,
     "excluded": 19,
     "no tech category": 8
    }
@@ -354,7 +364,7 @@
    "fetched": 35,
    "matched": 2,
    "error": null,
-   "seconds": 1.4,
+   "seconds": 1.9,
    "rejected": {
     "not internship": 32,
     "excluded": 1
@@ -368,7 +378,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.3,
    "rejected": {}
   },
   {
@@ -383,20 +393,6 @@
    "rejected": {}
   },
   {
-   "source": "successfactors:EY",
-   "kind": "successfactors",
-   "company": "EY",
-   "ok": true,
-   "fetched": 115,
-   "matched": 0,
-   "error": null,
-   "seconds": 6.3,
-   "rejected": {
-    "not internship": 114,
-    "not malaysia": 1
-   }
-  },
-  {
    "source": "successfactors:Petronas",
    "kind": "successfactors",
    "company": "Petronas",
@@ -404,7 +400,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 9.9,
+   "seconds": 7.6,
    "rejected": {}
   },
   {
@@ -415,7 +411,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 1.4,
+   "seconds": 1.7,
    "rejected": {}
   },
   {
@@ -426,7 +422,7 @@
    "fetched": 607,
    "matched": 0,
    "error": null,
-   "seconds": 34.9,
+   "seconds": 23.9,
    "rejected": {
     "not malaysia": 607
    }
