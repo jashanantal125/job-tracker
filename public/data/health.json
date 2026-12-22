@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-22T07:53+00:00",
- "sources_ok": 15,
- "sources_failed": 24,
+ "checked_at": "2026-12-22T15:45+00:00",
+ "sources_ok": 12,
+ "sources_failed": 27,
  "active_jobs": 34,
- "new_this_run": 2,
+ "new_this_run": 0,
  "sources": [
   {
    "source": "eightfold:Microsoft",
@@ -46,6 +46,36 @@
    "seconds": null
   },
   {
+   "source": "linkedin",
+   "kind": "linkedin",
+   "company": null,
+   "ok": false,
+   "fetched": 0,
+   "matched": 0,
+   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=product&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
+   "seconds": null
+  },
+  {
+   "source": "oracle:Oracle",
+   "kind": "oracle",
+   "company": "Oracle",
+   "ok": false,
+   "fetched": 0,
+   "matched": 0,
+   "error": "HttpError: TimeoutError: The read operation timed out for https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_45001,keyword=%22intern%22,limit=25,offset=0,sortBy=POSTING_DATE",
+   "seconds": null
+  },
+  {
+   "source": "successfactors:EY",
+   "kind": "successfactors",
+   "company": "EY",
+   "ok": false,
+   "fetched": 0,
+   "matched": 0,
+   "error": "HttpError: URLError: <urlopen error timed out> for https://careers.ey.com/search/?q=intern&locationsearch=Malaysia&startrow=0",
+   "seconds": null
+  },
+  {
    "source": "workday:AIA",
    "kind": "workday",
    "company": "AIA",
@@ -83,6 +113,16 @@
    "fetched": 0,
    "matched": 0,
    "error": "HttpError: HTTP 429 for https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs",
+   "seconds": null
+  },
+  {
+   "source": "workday:DXC Technology",
+   "kind": "workday",
+   "company": "DXC Technology",
+   "ok": false,
+   "fetched": 0,
+   "matched": 0,
+   "error": "HttpError: HTTP 429 for https://dxctechnology.wd1.myworkdayjobs.com/wday/cxs/dxctechnology/DXCJobs/jobs",
    "seconds": null
   },
   {
@@ -142,7 +182,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://keysight.wd5.myworkdayjobs.com/wday/cxs/keysight/Keysight/jobs",
+   "error": "HttpError: HTTP 422 for https://keysight.wd5.myworkdayjobs.com/wday/cxs/keysight/Keysight/jobs",
    "seconds": null
   },
   {
@@ -163,16 +203,6 @@
    "fetched": 0,
    "matched": 0,
    "error": "HttpError: HTTP 422 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
-   "seconds": null
-  },
-  {
-   "source": "workday:Mastercard",
-   "kind": "workday",
-   "company": "Mastercard",
-   "ok": false,
-   "fetched": 0,
-   "matched": 0,
-   "error": "HttpError: HTTP 429 for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
    "seconds": null
   },
   {
@@ -202,7 +232,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "HttpError: HTTP 422 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "seconds": null
   },
   {
@@ -253,7 +283,7 @@
    "fetched": 5,
    "matched": 4,
    "error": null,
-   "seconds": 1.2,
+   "seconds": 0.7,
    "rejected": {
     "excluded": 1
    }
@@ -263,41 +293,13 @@
    "kind": "greenhouse",
    "company": "Agoda",
    "ok": true,
-   "fetched": 293,
+   "fetched": 296,
    "matched": 0,
    "error": null,
    "seconds": 0.5,
    "rejected": {
-    "not malaysia": 269,
+    "not malaysia": 272,
     "not internship": 24
-   }
-  },
-  {
-   "source": "linkedin",
-   "kind": "linkedin",
-   "company": null,
-   "ok": true,
-   "fetched": 59,
-   "matched": 0,
-   "error": null,
-   "seconds": 2.6,
-   "rejected": {
-    "not an MNC": 46,
-    "not internship": 13
-   }
-  },
-  {
-   "source": "oracle:Oracle",
-   "kind": "oracle",
-   "company": "Oracle",
-   "ok": true,
-   "fetched": 382,
-   "matched": 1,
-   "error": null,
-   "seconds": 21.5,
-   "rejected": {
-    "not malaysia": 380,
-    "not internship": 1
    }
   },
   {
@@ -305,13 +307,13 @@
    "kind": "oracle",
    "company": "Texas Instruments",
    "ok": true,
-   "fetched": 291,
+   "fetched": 292,
    "matched": 1,
    "error": null,
-   "seconds": 13.2,
+   "seconds": 12.9,
    "rejected": {
-    "not malaysia": 271,
-    "not internship": 14,
+    "not malaysia": 273,
+    "not internship": 13,
     "excluded": 5
    }
   },
@@ -320,12 +322,12 @@
    "kind": "smartrecruiters",
    "company": "Bosch",
    "ok": true,
-   "fetched": 164,
+   "fetched": 165,
    "matched": 7,
    "error": null,
-   "seconds": 11.7,
+   "seconds": 12.2,
    "rejected": {
-    "not internship": 129,
+    "not internship": 130,
     "no tech category": 9,
     "excluded": 19
    }
@@ -363,22 +365,8 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "rejected": {}
-  },
-  {
-   "source": "successfactors:EY",
-   "kind": "successfactors",
-   "company": "EY",
-   "ok": true,
-   "fetched": 115,
-   "matched": 0,
-   "error": null,
-   "seconds": 8.8,
-   "rejected": {
-    "not internship": 114,
-    "not malaysia": 1
-   }
   },
   {
    "source": "successfactors:Petronas",
@@ -388,7 +376,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 9.0,
+   "seconds": 7.6,
    "rejected": {}
   },
   {
@@ -399,7 +387,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 1.6,
+   "seconds": 1.8,
    "rejected": {}
   },
   {
@@ -410,24 +398,22 @@
    "fetched": 14,
    "matched": 0,
    "error": null,
-   "seconds": 5.6,
+   "seconds": 0.9,
    "rejected": {
     "not internship": 14
    }
   },
   {
-   "source": "workday:DXC Technology",
+   "source": "workday:Mastercard",
    "kind": "workday",
-   "company": "DXC Technology",
+   "company": "Mastercard",
    "ok": true,
-   "fetched": 57,
-   "matched": 9,
+   "fetched": 6,
+   "matched": 0,
    "error": null,
-   "seconds": 22.7,
+   "seconds": 3.3,
    "rejected": {
-    "not internship": 46,
-    "excluded": 1,
-    "no tech category": 1
+    "not internship": 6
    }
   },
   {
@@ -435,12 +421,12 @@
    "kind": "workday",
    "company": "Salesforce",
    "ok": true,
-   "fetched": 606,
+   "fetched": 603,
    "matched": 0,
    "error": null,
-   "seconds": 29.3,
+   "seconds": 27.0,
    "rejected": {
-    "not malaysia": 606
+    "not malaysia": 603
    }
   }
  ],
