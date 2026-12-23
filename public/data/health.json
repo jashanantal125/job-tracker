@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-22T21:22+00:00",
- "sources_ok": 15,
- "sources_failed": 24,
+ "checked_at": "2026-12-23T01:39+00:00",
+ "sources_ok": 11,
+ "sources_failed": 28,
  "active_jobs": 34,
  "new_this_run": 0,
  "sources": [
@@ -52,7 +52,17 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
+   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=software&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
+   "seconds": null
+  },
+  {
+   "source": "successfactors:EY",
+   "kind": "successfactors",
+   "company": "EY",
+   "ok": false,
+   "fetched": 0,
+   "matched": 0,
+   "error": "HttpError: URLError: <urlopen error timed out> for https://careers.ey.com/search/?q=intern&locationsearch=Malaysia&startrow=0",
    "seconds": null
   },
   {
@@ -72,7 +82,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 422 for https://amd.wd1.myworkdayjobs.com/wday/cxs/amd/External/jobs",
+   "error": "HttpError: HTTP 429 for https://amd.wd1.myworkdayjobs.com/wday/cxs/amd/External/jobs",
    "seconds": null
   },
   {
@@ -83,6 +93,16 @@
    "fetched": 0,
    "matched": 0,
    "error": "HttpError: HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
+   "seconds": null
+  },
+  {
+   "source": "workday:Broadcom",
+   "kind": "workday",
+   "company": "Broadcom",
+   "ok": false,
+   "fetched": 0,
+   "matched": 0,
+   "error": "HttpError: HTTP 429 for https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
    "seconds": null
   },
   {
@@ -222,7 +242,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 422 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "HttpError: HTTP 429 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "seconds": null
   },
   {
@@ -242,7 +262,27 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "DeadlineExceeded: run deadline reached",
+   "error": "HttpError: HTTP 429 for https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs",
+   "seconds": null
+  },
+  {
+   "source": "workday:Shell",
+   "kind": "workday",
+   "company": "Shell",
+   "ok": false,
+   "fetched": 0,
+   "matched": 0,
+   "error": "HttpError: HTTP 429 for https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs",
+   "seconds": null
+  },
+  {
+   "source": "workday:Unilever",
+   "kind": "workday",
+   "company": "Unilever",
+   "ok": false,
+   "fetched": 0,
+   "matched": 0,
+   "error": "HttpError: HTTP 429 for https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "seconds": null
   },
   {
@@ -253,7 +293,7 @@
    "fetched": 5,
    "matched": 4,
    "error": null,
-   "seconds": 1.6,
+   "seconds": 0.4,
    "rejected": {
     "excluded": 1
    }
@@ -266,7 +306,7 @@
    "fetched": 298,
    "matched": 0,
    "error": null,
-   "seconds": 0.7,
+   "seconds": 0.4,
    "rejected": {
     "not malaysia": 274,
     "not internship": 24
@@ -277,12 +317,12 @@
    "kind": "oracle",
    "company": "Oracle",
    "ok": true,
-   "fetched": 386,
+   "fetched": 384,
    "matched": 1,
    "error": null,
-   "seconds": 22.7,
+   "seconds": 22.4,
    "rejected": {
-    "not malaysia": 384,
+    "not malaysia": 382,
     "not internship": 1
    }
   },
@@ -294,7 +334,7 @@
    "fetched": 292,
    "matched": 1,
    "error": null,
-   "seconds": 12.1,
+   "seconds": 13.8,
    "rejected": {
     "not malaysia": 273,
     "not internship": 13,
@@ -309,7 +349,7 @@
    "fetched": 165,
    "matched": 7,
    "error": null,
-   "seconds": 8.9,
+   "seconds": 12.0,
    "rejected": {
     "not internship": 130,
     "no tech category": 9,
@@ -321,12 +361,12 @@
    "kind": "smartrecruiters",
    "company": "Experian",
    "ok": true,
-   "fetched": 35,
+   "fetched": 36,
    "matched": 2,
    "error": null,
-   "seconds": 1.5,
+   "seconds": 1.7,
    "rejected": {
-    "not internship": 32,
+    "not internship": 33,
     "excluded": 1
    }
   },
@@ -338,7 +378,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "rejected": {}
   },
   {
@@ -353,20 +393,6 @@
    "rejected": {}
   },
   {
-   "source": "successfactors:EY",
-   "kind": "successfactors",
-   "company": "EY",
-   "ok": true,
-   "fetched": 115,
-   "matched": 0,
-   "error": null,
-   "seconds": 5.7,
-   "rejected": {
-    "not internship": 114,
-    "not malaysia": 1
-   }
-  },
-  {
    "source": "successfactors:Petronas",
    "kind": "successfactors",
    "company": "Petronas",
@@ -374,7 +400,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 8.1,
+   "seconds": 7.8,
    "rejected": {}
   },
   {
@@ -385,59 +411,20 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 1.4,
+   "seconds": 1.9,
    "rejected": {}
-  },
-  {
-   "source": "workday:Broadcom",
-   "kind": "workday",
-   "company": "Broadcom",
-   "ok": true,
-   "fetched": 14,
-   "matched": 0,
-   "error": null,
-   "seconds": 0.8,
-   "rejected": {
-    "not internship": 14
-   }
   },
   {
    "source": "workday:Salesforce",
    "kind": "workday",
    "company": "Salesforce",
    "ok": true,
-   "fetched": 598,
+   "fetched": 594,
    "matched": 0,
    "error": null,
-   "seconds": 34.6,
+   "seconds": 25.2,
    "rejected": {
-    "not malaysia": 598
-   }
-  },
-  {
-   "source": "workday:Shell",
-   "kind": "workday",
-   "company": "Shell",
-   "ok": true,
-   "fetched": 6,
-   "matched": 0,
-   "error": null,
-   "seconds": 7.6,
-   "rejected": {
-    "not internship": 6
-   }
-  },
-  {
-   "source": "workday:Unilever",
-   "kind": "workday",
-   "company": "Unilever",
-   "ok": true,
-   "fetched": 12,
-   "matched": 0,
-   "error": null,
-   "seconds": 2.3,
-   "rejected": {
-    "not internship": 12
+    "not malaysia": 594
    }
   }
  ],
