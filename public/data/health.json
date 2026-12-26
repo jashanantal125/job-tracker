@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-26T14:49+00:00",
- "sources_ok": 13,
- "sources_failed": 26,
+ "checked_at": "2026-12-26T19:21+00:00",
+ "sources_ok": 15,
+ "sources_failed": 24,
  "active_jobs": 34,
  "new_this_run": 0,
  "sources": [
@@ -186,16 +186,6 @@
    "seconds": null
   },
   {
-   "source": "workday:Mastercard",
-   "kind": "workday",
-   "company": "Mastercard",
-   "ok": false,
-   "fetched": 0,
-   "matched": 0,
-   "error": "HttpError: HTTP 429 for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
-   "seconds": null
-  },
-  {
    "source": "workday:Micron",
    "kind": "workday",
    "company": "Micron",
@@ -222,7 +212,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "HttpError: HTTP 422 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "seconds": null
   },
   {
@@ -246,16 +236,6 @@
    "seconds": null
   },
   {
-   "source": "workday:Shell",
-   "kind": "workday",
-   "company": "Shell",
-   "ok": false,
-   "fetched": 0,
-   "matched": 0,
-   "error": "HttpError: HTTP 429 for https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs",
-   "seconds": null
-  },
-  {
    "source": "workday:Unilever",
    "kind": "workday",
    "company": "Unilever",
@@ -273,7 +253,7 @@
    "fetched": 5,
    "matched": 4,
    "error": null,
-   "seconds": 1.2,
+   "seconds": 1.0,
    "rejected": {
     "excluded": 1
    }
@@ -286,7 +266,7 @@
    "fetched": 295,
    "matched": 0,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.5,
    "rejected": {
     "not malaysia": 271,
     "not internship": 24
@@ -297,12 +277,12 @@
    "kind": "oracle",
    "company": "Oracle",
    "ok": true,
-   "fetched": 389,
+   "fetched": 390,
    "matched": 1,
    "error": null,
-   "seconds": 19.9,
+   "seconds": 20.0,
    "rejected": {
-    "not malaysia": 387,
+    "not malaysia": 388,
     "not internship": 1
    }
   },
@@ -314,7 +294,7 @@
    "fetched": 281,
    "matched": 1,
    "error": null,
-   "seconds": 10.9,
+   "seconds": 11.6,
    "rejected": {
     "not malaysia": 261,
     "not internship": 14,
@@ -330,7 +310,7 @@
    "fetched": 164,
    "matched": 7,
    "error": null,
-   "seconds": 12.3,
+   "seconds": 10.8,
    "rejected": {
     "not internship": 129,
     "no tech category": 9,
@@ -345,7 +325,7 @@
    "fetched": 25,
    "matched": 1,
    "error": null,
-   "seconds": 1.1,
+   "seconds": 0.8,
    "rejected": {
     "not internship": 24
    }
@@ -380,7 +360,7 @@
    "fetched": 116,
    "matched": 0,
    "error": null,
-   "seconds": 6.9,
+   "seconds": 6.1,
    "rejected": {
     "not internship": 114,
     "not malaysia": 2
@@ -405,7 +385,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 1.6,
+   "seconds": 1.4,
    "rejected": {}
   },
   {
@@ -416,9 +396,22 @@
    "fetched": 13,
    "matched": 0,
    "error": null,
-   "seconds": 0.8,
+   "seconds": 0.6,
    "rejected": {
     "not internship": 13
+   }
+  },
+  {
+   "source": "workday:Mastercard",
+   "kind": "workday",
+   "company": "Mastercard",
+   "ok": true,
+   "fetched": 6,
+   "matched": 0,
+   "error": null,
+   "seconds": 9.8,
+   "rejected": {
+    "not internship": 6
    }
   },
   {
@@ -426,12 +419,25 @@
    "kind": "workday",
    "company": "Salesforce",
    "ok": true,
-   "fetched": 575,
+   "fetched": 574,
    "matched": 0,
    "error": null,
-   "seconds": 29.0,
+   "seconds": 33.4,
    "rejected": {
-    "not malaysia": 575
+    "not malaysia": 574
+   }
+  },
+  {
+   "source": "workday:Shell",
+   "kind": "workday",
+   "company": "Shell",
+   "ok": true,
+   "fetched": 3,
+   "matched": 0,
+   "error": null,
+   "seconds": 6.5,
+   "rejected": {
+    "not internship": 3
    }
   }
  ],
