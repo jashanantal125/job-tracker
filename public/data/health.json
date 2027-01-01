@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-01T02:36+00:00",
+ "checked_at": "2027-01-01T10:09+00:00",
  "sources_ok": 14,
  "sources_failed": 25,
  "active_jobs": 37,
@@ -52,7 +52,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
+   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=software&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
    "seconds": null
   },
   {
@@ -96,16 +96,6 @@
    "seconds": null
   },
   {
-   "source": "workday:DXC Technology",
-   "kind": "workday",
-   "company": "DXC Technology",
-   "ok": false,
-   "fetched": 0,
-   "matched": 0,
-   "error": "HttpError: HTTP 429 for https://dxctechnology.wd1.myworkdayjobs.com/wday/cxs/dxctechnology/DXCJobs/jobs",
-   "seconds": null
-  },
-  {
    "source": "workday:Dell Technologies",
    "kind": "workday",
    "company": "Dell Technologies",
@@ -123,6 +113,16 @@
    "fetched": 0,
    "matched": 0,
    "error": "HttpError: HTTP 429 for https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
+   "seconds": null
+  },
+  {
+   "source": "workday:Hewlett Packard Enterprise",
+   "kind": "workday",
+   "company": "Hewlett Packard Enterprise",
+   "ok": false,
+   "fetched": 0,
+   "matched": 0,
+   "error": "HttpError: HTTP 429 for https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs",
    "seconds": null
   },
   {
@@ -263,7 +263,7 @@
    "fetched": 5,
    "matched": 4,
    "error": null,
-   "seconds": 1.4,
+   "seconds": 1.5,
    "rejected": {
     "excluded": 1
    }
@@ -273,12 +273,12 @@
    "kind": "greenhouse",
    "company": "Agoda",
    "ok": true,
-   "fetched": 284,
+   "fetched": 285,
    "matched": 0,
    "error": null,
-   "seconds": 0.7,
+   "seconds": 0.6,
    "rejected": {
-    "not malaysia": 263,
+    "not malaysia": 264,
     "not internship": 21
    }
   },
@@ -287,12 +287,12 @@
    "kind": "oracle",
    "company": "Oracle",
    "ok": true,
-   "fetched": 362,
+   "fetched": 361,
    "matched": 1,
    "error": null,
-   "seconds": 24.7,
+   "seconds": 19.4,
    "rejected": {
-    "not malaysia": 360,
+    "not malaysia": 359,
     "not internship": 1
    }
   },
@@ -301,13 +301,13 @@
    "kind": "oracle",
    "company": "Texas Instruments",
    "ok": true,
-   "fetched": 272,
+   "fetched": 271,
    "matched": 0,
    "error": null,
-   "seconds": 14.6,
+   "seconds": 11.7,
    "rejected": {
+    "not malaysia": 263,
     "excluded": 2,
-    "not malaysia": 264,
     "not internship": 6
    }
   },
@@ -369,7 +369,7 @@
    "fetched": 108,
    "matched": 0,
    "error": null,
-   "seconds": 5.9,
+   "seconds": 6.5,
    "rejected": {
     "not internship": 106,
     "not malaysia": 2
@@ -383,7 +383,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 9.5,
+   "seconds": 10.0,
    "rejected": {}
   },
   {
@@ -394,7 +394,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 1.8,
+   "seconds": 1.6,
    "rejected": {}
   },
   {
@@ -411,17 +411,18 @@
    }
   },
   {
-   "source": "workday:Hewlett Packard Enterprise",
+   "source": "workday:DXC Technology",
    "kind": "workday",
-   "company": "Hewlett Packard Enterprise",
+   "company": "DXC Technology",
    "ok": true,
-   "fetched": 30,
-   "matched": 1,
+   "fetched": 56,
+   "matched": 9,
    "error": null,
-   "seconds": 8.0,
+   "seconds": 29.5,
    "rejected": {
-    "excluded": 2,
-    "not internship": 27
+    "not internship": 45,
+    "excluded": 1,
+    "no tech category": 1
    }
   },
   {
@@ -429,12 +430,12 @@
    "kind": "workday",
    "company": "Salesforce",
    "ok": true,
-   "fetched": 541,
+   "fetched": 538,
    "matched": 0,
    "error": null,
-   "seconds": 27.9,
+   "seconds": 30.9,
    "rejected": {
-    "not malaysia": 541
+    "not malaysia": 538
    }
   }
  ],
