@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-31T21:48+00:00",
- "sources_ok": 13,
- "sources_failed": 26,
+ "checked_at": "2027-01-01T02:36+00:00",
+ "sources_ok": 14,
+ "sources_failed": 25,
  "active_jobs": 37,
  "new_this_run": 0,
  "sources": [
@@ -72,7 +72,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://amd.wd1.myworkdayjobs.com/wday/cxs/amd/External/jobs",
+   "error": "HttpError: HTTP 422 for https://amd.wd1.myworkdayjobs.com/wday/cxs/amd/External/jobs",
    "seconds": null
   },
   {
@@ -83,16 +83,6 @@
    "fetched": 0,
    "matched": 0,
    "error": "HttpError: HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
-   "seconds": null
-  },
-  {
-   "source": "workday:Broadcom",
-   "kind": "workday",
-   "company": "Broadcom",
-   "ok": false,
-   "fetched": 0,
-   "matched": 0,
-   "error": "HttpError: HTTP 429 for https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
    "seconds": null
   },
   {
@@ -122,7 +112,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs",
+   "error": "HttpError: HTTP 422 for https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs",
    "seconds": null
   },
   {
@@ -182,7 +172,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
+   "error": "HttpError: HTTP 422 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
    "seconds": null
   },
   {
@@ -273,7 +263,7 @@
    "fetched": 5,
    "matched": 4,
    "error": null,
-   "seconds": 0.7,
+   "seconds": 1.4,
    "rejected": {
     "excluded": 1
    }
@@ -286,7 +276,7 @@
    "fetched": 284,
    "matched": 0,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.7,
    "rejected": {
     "not malaysia": 263,
     "not internship": 21
@@ -297,12 +287,12 @@
    "kind": "oracle",
    "company": "Oracle",
    "ok": true,
-   "fetched": 361,
+   "fetched": 362,
    "matched": 1,
    "error": null,
-   "seconds": 20.0,
+   "seconds": 24.7,
    "rejected": {
-    "not malaysia": 359,
+    "not malaysia": 360,
     "not internship": 1
    }
   },
@@ -314,7 +304,7 @@
    "fetched": 272,
    "matched": 0,
    "error": null,
-   "seconds": 12.0,
+   "seconds": 14.6,
    "rejected": {
     "excluded": 2,
     "not malaysia": 264,
@@ -329,7 +319,7 @@
    "fetched": 163,
    "matched": 8,
    "error": null,
-   "seconds": 8.3,
+   "seconds": 11.0,
    "rejected": {
     "not internship": 130,
     "no tech category": 8,
@@ -344,7 +334,7 @@
    "fetched": 25,
    "matched": 1,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.7,
    "rejected": {
     "not internship": 24
    }
@@ -368,7 +358,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "rejected": {}
   },
   {
@@ -379,7 +369,7 @@
    "fetched": 108,
    "matched": 0,
    "error": null,
-   "seconds": 5.0,
+   "seconds": 5.9,
    "rejected": {
     "not internship": 106,
     "not malaysia": 2
@@ -393,7 +383,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 8.8,
+   "seconds": 9.5,
    "rejected": {}
   },
   {
@@ -404,8 +394,21 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 1.6,
+   "seconds": 1.8,
    "rejected": {}
+  },
+  {
+   "source": "workday:Broadcom",
+   "kind": "workday",
+   "company": "Broadcom",
+   "ok": true,
+   "fetched": 12,
+   "matched": 0,
+   "error": null,
+   "seconds": 0.7,
+   "rejected": {
+    "not internship": 12
+   }
   },
   {
    "source": "workday:Hewlett Packard Enterprise",
@@ -415,7 +418,7 @@
    "fetched": 30,
    "matched": 1,
    "error": null,
-   "seconds": 10.4,
+   "seconds": 8.0,
    "rejected": {
     "excluded": 2,
     "not internship": 27
@@ -429,7 +432,7 @@
    "fetched": 541,
    "matched": 0,
    "error": null,
-   "seconds": 31.1,
+   "seconds": 27.9,
    "rejected": {
     "not malaysia": 541
    }
