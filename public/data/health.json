@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-02T05:51+00:00",
+ "checked_at": "2027-01-02T13:28+00:00",
  "sources_ok": 12,
  "sources_failed": 27,
  "active_jobs": 37,
@@ -52,7 +52,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
+   "error": "HttpError: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=software&location=Malaysia&geoId=106808692&f_JT=I&f_TPR=r604800&start=0",
    "seconds": null
   },
   {
@@ -283,7 +283,7 @@
    "fetched": 5,
    "matched": 4,
    "error": null,
-   "seconds": 0.7,
+   "seconds": 0.8,
    "rejected": {
     "excluded": 1
    }
@@ -296,7 +296,7 @@
    "fetched": 285,
    "matched": 0,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.4,
    "rejected": {
     "not malaysia": 264,
     "not internship": 21
@@ -310,7 +310,7 @@
    "fetched": 358,
    "matched": 1,
    "error": null,
-   "seconds": 19.0,
+   "seconds": 18.5,
    "rejected": {
     "not malaysia": 356,
     "not internship": 1
@@ -324,7 +324,7 @@
    "fetched": 271,
    "matched": 0,
    "error": null,
-   "seconds": 11.2,
+   "seconds": 12.7,
    "rejected": {
     "not malaysia": 263,
     "excluded": 2,
@@ -339,7 +339,7 @@
    "fetched": 163,
    "matched": 8,
    "error": null,
-   "seconds": 10.5,
+   "seconds": 7.8,
    "rejected": {
     "not internship": 130,
     "no tech category": 8,
@@ -354,7 +354,7 @@
    "fetched": 25,
    "matched": 1,
    "error": null,
-   "seconds": 0.7,
+   "seconds": 0.4,
    "rejected": {
     "not internship": 24
    }
@@ -367,7 +367,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.2,
    "rejected": {}
   },
   {
@@ -378,7 +378,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "rejected": {}
   },
   {
@@ -389,7 +389,7 @@
    "fetched": 108,
    "matched": 0,
    "error": null,
-   "seconds": 6.5,
+   "seconds": 4.1,
    "rejected": {
     "not internship": 106,
     "not malaysia": 2
@@ -403,7 +403,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 8.5,
+   "seconds": 8.4,
    "rejected": {}
   },
   {
@@ -414,7 +414,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 1.5,
+   "seconds": 1.2,
    "rejected": {}
   },
   {
@@ -422,12 +422,12 @@
    "kind": "workday",
    "company": "Salesforce",
    "ok": true,
-   "fetched": 537,
+   "fetched": 534,
    "matched": 0,
    "error": null,
-   "seconds": 20.5,
+   "seconds": 27.6,
    "rejected": {
-    "not malaysia": 537
+    "not malaysia": 534
    }
   }
  ],
