@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-02T00:01+00:00",
+ "checked_at": "2027-01-02T05:51+00:00",
  "sources_ok": 12,
  "sources_failed": 27,
  "active_jobs": 37,
@@ -283,7 +283,7 @@
    "fetched": 5,
    "matched": 4,
    "error": null,
-   "seconds": 1.0,
+   "seconds": 0.7,
    "rejected": {
     "excluded": 1
    }
@@ -324,7 +324,7 @@
    "fetched": 271,
    "matched": 0,
    "error": null,
-   "seconds": 11.5,
+   "seconds": 11.2,
    "rejected": {
     "not malaysia": 263,
     "excluded": 2,
@@ -339,7 +339,7 @@
    "fetched": 163,
    "matched": 8,
    "error": null,
-   "seconds": 9.9,
+   "seconds": 10.5,
    "rejected": {
     "not internship": 130,
     "no tech category": 8,
@@ -354,7 +354,7 @@
    "fetched": 25,
    "matched": 1,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.7,
    "rejected": {
     "not internship": 24
    }
@@ -367,7 +367,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.4,
    "rejected": {}
   },
   {
@@ -378,7 +378,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "rejected": {}
   },
   {
@@ -389,7 +389,7 @@
    "fetched": 108,
    "matched": 0,
    "error": null,
-   "seconds": 5.6,
+   "seconds": 6.5,
    "rejected": {
     "not internship": 106,
     "not malaysia": 2
@@ -403,7 +403,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 9.2,
+   "seconds": 8.5,
    "rejected": {}
   },
   {
@@ -414,7 +414,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 1.3,
+   "seconds": 1.5,
    "rejected": {}
   },
   {
@@ -425,7 +425,7 @@
    "fetched": 537,
    "matched": 0,
    "error": null,
-   "seconds": 31.3,
+   "seconds": 20.5,
    "rejected": {
     "not malaysia": 537
    }
