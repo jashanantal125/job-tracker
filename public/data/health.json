@@ -1,7 +1,7 @@
 {
- "checked_at": "2027-01-02T13:28+00:00",
- "sources_ok": 12,
- "sources_failed": 27,
+ "checked_at": "2027-01-02T19:04+00:00",
+ "sources_ok": 13,
+ "sources_failed": 26,
  "active_jobs": 37,
  "new_this_run": 0,
  "sources": [
@@ -172,7 +172,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://keysight.wd5.myworkdayjobs.com/wday/cxs/keysight/Keysight/jobs",
+   "error": "HttpError: HTTP 422 for https://keysight.wd5.myworkdayjobs.com/wday/cxs/keysight/Keysight/jobs",
    "seconds": null
   },
   {
@@ -192,7 +192,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
+   "error": "HttpError: HTTP 422 for https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs",
    "seconds": null
   },
   {
@@ -232,7 +232,7 @@
    "ok": false,
    "fetched": 0,
    "matched": 0,
-   "error": "HttpError: HTTP 429 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "HttpError: HTTP 422 for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "seconds": null
   },
   {
@@ -266,16 +266,6 @@
    "seconds": null
   },
   {
-   "source": "workday:Unilever",
-   "kind": "workday",
-   "company": "Unilever",
-   "ok": false,
-   "fetched": 0,
-   "matched": 0,
-   "error": "HttpError: HTTP 429 for https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
-   "seconds": null
-  },
-  {
    "source": "amazon:Amazon / AWS",
    "kind": "amazon",
    "company": "Amazon / AWS",
@@ -283,7 +273,7 @@
    "fetched": 5,
    "matched": 4,
    "error": null,
-   "seconds": 0.8,
+   "seconds": 0.9,
    "rejected": {
     "excluded": 1
    }
@@ -293,12 +283,12 @@
    "kind": "greenhouse",
    "company": "Agoda",
    "ok": true,
-   "fetched": 285,
+   "fetched": 284,
    "matched": 0,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.5,
    "rejected": {
-    "not malaysia": 264,
+    "not malaysia": 263,
     "not internship": 21
    }
   },
@@ -310,7 +300,7 @@
    "fetched": 358,
    "matched": 1,
    "error": null,
-   "seconds": 18.5,
+   "seconds": 18.4,
    "rejected": {
     "not malaysia": 356,
     "not internship": 1
@@ -324,7 +314,7 @@
    "fetched": 271,
    "matched": 0,
    "error": null,
-   "seconds": 12.7,
+   "seconds": 11.4,
    "rejected": {
     "not malaysia": 263,
     "excluded": 2,
@@ -339,7 +329,7 @@
    "fetched": 163,
    "matched": 8,
    "error": null,
-   "seconds": 7.8,
+   "seconds": 10.8,
    "rejected": {
     "not internship": 130,
     "no tech category": 8,
@@ -354,7 +344,7 @@
    "fetched": 25,
    "matched": 1,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.6,
    "rejected": {
     "not internship": 24
    }
@@ -367,7 +357,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "rejected": {}
   },
   {
@@ -378,7 +368,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "rejected": {}
   },
   {
@@ -389,7 +379,7 @@
    "fetched": 108,
    "matched": 0,
    "error": null,
-   "seconds": 4.1,
+   "seconds": 6.8,
    "rejected": {
     "not internship": 106,
     "not malaysia": 2
@@ -403,7 +393,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 8.4,
+   "seconds": 10.2,
    "rejected": {}
   },
   {
@@ -414,7 +404,7 @@
    "fetched": 0,
    "matched": 0,
    "error": null,
-   "seconds": 1.2,
+   "seconds": 1.7,
    "rejected": {}
   },
   {
@@ -425,9 +415,22 @@
    "fetched": 534,
    "matched": 0,
    "error": null,
-   "seconds": 27.6,
+   "seconds": 20.1,
    "rejected": {
     "not malaysia": 534
+   }
+  },
+  {
+   "source": "workday:Unilever",
+   "kind": "workday",
+   "company": "Unilever",
+   "ok": true,
+   "fetched": 4,
+   "matched": 0,
+   "error": null,
+   "seconds": 2.6,
+   "rejected": {
+    "not internship": 4
    }
   }
  ],
